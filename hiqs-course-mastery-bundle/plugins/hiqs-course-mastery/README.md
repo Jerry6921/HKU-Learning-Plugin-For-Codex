@@ -1,8 +1,14 @@
 # HKU Learning Plugin for Codex
 
-把香港大学 Moodle 课件同步到 Mac，再在 Codex 里查作业要求、复习讲义，或把已确认的课程截止日期加入 Apple 提醒事项与日历。查课程事实时，插件会回读本机资料，回答可附 Moodle 活动、文件及页码等出处。
+把香港大学 Moodle 课件同步到 Mac，在 Codex 里查作业要求、复习讲义，或将已确认的截止日期加入 Apple 提醒事项与日历。当前插件版本为 **0.3.5**。
 
-当前插件版本为 **0.2.4**。
+## 在同一页学一门课
+
+在 Codex 里调用 `$learning-workspace`，或在插件目录运行 `/bin/sh ./web/launch.sh`。从首页选课程和已同步的讲义 PDF。网页用 Codex 的当前登录生成回答，启动需要 PATH 中的 Node.js 18+ 或 Mac 版 ChatGPT 自带的 Node。
+
+知识地图显示各学习单元、相关页码和讲解进度。讲解附课堂原页、短笔记和必要的图解。输入框留空发送即可续讲，阅读时可预加载下一单元和一道练习。点回答旁「复述」下方的练习按钮进入子对话。教练优先匹配同课程历年题，再根据当前知识点出题。
+
+学习记录保存在 `~/Library/Application Support/Vibe Learning for Codex/`。PDF 页码从 1 开始。独立达标后建议 24 小时后复测，也可以提前练变式。[查看关键功能](https://github.com/Jerry6921/HKU-Learning-Plugin-For-Codex#关键功能)
 
 ## 快速开始
 

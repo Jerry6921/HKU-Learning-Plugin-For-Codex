@@ -23,6 +23,7 @@ PLUGIN_OWNED = frozenset(map(Path, (
     "pyproject.toml",
     "scripts/run-hiqs.sh",
     "src/hsas/__main__.py",
+    "src/hsas/learning_sources.py",
     "src/hsas/core/__init__.py",
     "src/hsas/core/facade.py",
     "src/hsas/core/ports.py",
@@ -92,6 +93,11 @@ def _check_layout(root: Path, files: list[Path]) -> None:
     skill_dir = PLUGIN / manifest["skills"]
     if not any(path.parent.parent == skill_dir and path.name == "SKILL.md" for path in bundled):
         raise ValueError("Plugin manifest must point to bundled skills")
+    web = PLUGIN / "web"
+    required_web = ("launch.sh", "serve.mjs", "mastery.mjs", "mastery.js", "mastery.css", "template.html",
+                    "home.html", "codex-agent.mjs", "LICENSE")
+    if missing_web := [name for name in required_web if web / name not in bundled]:
+        raise ValueError("Missing learning workspace files: " + ", ".join(missing_web))
     if PLUGIN / manifest["mcpServers"] != MCP_CONFIG:
         raise ValueError("Plugin manifest must point to the bundled MCP configuration")
     servers = json.loads((root / BUNDLE / MCP_CONFIG).read_text(encoding="utf-8"))["mcpServers"]

@@ -1,7 +1,7 @@
 {
   "name": "hiqs-course-mastery",
-  "version": "0.2.4",
-  "description": "Sync Moodle materials, review HKU Outlook course email, deliver confirmed course facts to Apple apps, and teach from course evidence.",
+  "version": "0.3.5",
+  "description": "Teach from HKU Moodle materials in Codex or a local visual study workspace, review course email, and deliver confirmed course facts to Apple apps.",
   "skills": "./prompt/",
   "mcpServers": "./.mcp.json",
   "requires_local_executor": true,

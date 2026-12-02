@@ -25,4 +25,8 @@ fi
 
 export PYTHONPATH="$program_root/src"
 export PYTHONDONTWRITEBYTECODE=1
+if [ "${1:-}" = "--learning-data" ]; then
+    shift
+    exec "$python" -m hsas.learning_sources "$@"
+fi
 exec "$python" -m hsas.mcp "$@"

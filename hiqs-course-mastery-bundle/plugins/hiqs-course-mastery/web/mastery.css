@@ -1,0 +1,14 @@
+.hku-picker { margin: 24px 0; }
+.hku-picker label { display: block; margin-bottom: 8px; color: var(--ink-2); font-weight: 600; }
+.hku-picker-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) auto; gap: 8px; }
+.hku-control,.hku-button {
+  width: 100%; min-width: 0; border: 1px solid var(--rule); border-radius: 8px;
+  background: var(--sheet); color: var(--ink); padding: 8px 12px; font: inherit;
+}
+.hku-button { white-space: nowrap; cursor: pointer; font-weight: 600; }
+.hku-button:hover:not(:disabled) { color: var(--accent); }
+.hku-button:disabled,.hku-control:disabled { opacity: .5; }
+.hku-button:focus-visible,.hku-control:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.hku-status { color: var(--ink-2); margin: 8px 0 0; font-size: .875rem; }
+.hku-status:empty { display: none; }
+.hku-picker > .hku-button { width: auto; margin-top: 8px; }

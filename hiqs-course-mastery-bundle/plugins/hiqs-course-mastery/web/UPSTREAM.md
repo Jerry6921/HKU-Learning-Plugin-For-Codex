@@ -1,0 +1,1 @@
+The Vibe Learning web application is based on [Tasihi89/vibe-learning](https://github.com/Tasihi89/vibe-learning/tree/a3c73c5c16fa22eee403c3c94f89847f91c055e7). The original MIT license is included in this directory. The bundled libraries retain their licenses under `vendor/`.

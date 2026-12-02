@@ -12,9 +12,14 @@ The vendored source is stored at `src/hsas/web/static/ripple.js`. TypeScript
 annotations were mechanically removed so the component can run in HIQS without
 adding a JavaScript build toolchain.
 
+## Vibe Learning
+
+The Codex plugin bundles an adaptation of [Vibe Learning](https://github.com/Tasihi89/vibe-learning).
+The plugin’s `web/` directory includes the upstream revision in `UPSTREAM.md`,
+the MIT license in `LICENSE` and the bundled library notices in `vendor/README.md`.
+
 ## Removed browser client
 
 The former local React dashboard and its bundled dependencies (React, FullCalendar,
 Motion, Tailwind helpers and Lucide icons) were removed together with `ui/` and
-`src/hsas/web/`. No frontend runtime is shipped or required. The removed sources and
-their licence notices remain available in git history.
+`src/hsas/web/`. The removed sources and their licence notices remain available in git history.
